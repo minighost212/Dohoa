@@ -1,0 +1,2 @@
+C:\msys64\mingw64\bin\ar.exe qc libaeon_models.a CMakeFiles/aeon_models.dir/src/models/obj_model.cpp.obj CMakeFiles/aeon_models.dir/src/models/model_library.cpp.obj
+C:\msys64\mingw64\bin\ranlib.exe libaeon_models.a

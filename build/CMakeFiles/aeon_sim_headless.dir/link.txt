@@ -1,0 +1,2 @@
+C:\msys64\mingw64\bin\ar.exe qc libaeon_sim_headless.a CMakeFiles/aeon_sim_headless.dir/src/sim/parking_world.cpp.obj
+C:\msys64\mingw64\bin\ranlib.exe libaeon_sim_headless.a

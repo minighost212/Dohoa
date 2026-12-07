@@ -1,0 +1,2 @@
+C:\msys64\mingw64\bin\ar.exe qc libaeon_scene.a CMakeFiles/aeon_scene.dir/src/scene/guard_station.cpp.obj CMakeFiles/aeon_scene.dir/src/scene/basement_ramp.cpp.obj CMakeFiles/aeon_scene.dir/src/scene/hud.cpp.obj CMakeFiles/aeon_scene.dir/src/scene/scene_renderer.cpp.obj
+C:\msys64\mingw64\bin\ranlib.exe libaeon_scene.a

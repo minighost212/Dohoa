@@ -1,0 +1,3 @@
+C:\msys64\mingw64\bin\cmake.exe -E rm -f CMakeFiles\models_tests.dir/objects.a
+C:\msys64\mingw64\bin\ar.exe qc CMakeFiles\models_tests.dir/objects.a @CMakeFiles\models_tests.dir\objects1.rsp
+C:\msys64\mingw64\bin\g++.exe -O1 -g -DNDEBUG -Wl,--whole-archive CMakeFiles\models_tests.dir/objects.a -Wl,--no-whole-archive -o models_tests.exe -Wl,--out-implib,libmodels_tests.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\models_tests.dir\linkLibs.rsp

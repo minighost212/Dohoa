@@ -1,0 +1,3 @@
+C:\msys64\mingw64\bin\cmake.exe -E rm -f CMakeFiles\debug_full_state.dir/objects.a
+C:\msys64\mingw64\bin\ar.exe qc CMakeFiles\debug_full_state.dir/objects.a @CMakeFiles\debug_full_state.dir\objects1.rsp
+C:\msys64\mingw64\bin\g++.exe -O1 -g -DNDEBUG -Wl,--whole-archive CMakeFiles\debug_full_state.dir/objects.a -Wl,--no-whole-archive -o debug_full_state.exe -Wl,--out-implib,libdebug_full_state.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\debug_full_state.dir\linkLibs.rsp

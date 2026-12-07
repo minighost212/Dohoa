@@ -1,0 +1,2 @@
+C:\msys64\mingw64\bin\ar.exe qc libaeon_render.a CMakeFiles/aeon_render.dir/src/models/procedural_vios.cpp.obj CMakeFiles/aeon_render.dir/src/render/renderer.cpp.obj CMakeFiles/aeon_render.dir/src/render/camera.cpp.obj
+C:\msys64\mingw64\bin\ranlib.exe libaeon_render.a
